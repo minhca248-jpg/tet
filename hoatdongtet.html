@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<style>
+
+/* Tiêu đề chính */
+.title {
+    color: #d32f2f;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+  
+    padding-right: 20px;
+    text-align: center;
+}
+
+/* Khối từng hoạt động */
+.khoi{
+    position: relative;
+    margin-bottom: 50px;
+    padding-left: 30px;
+    display: flex; /* Kích hoạt nằm ngang */
+    align-items: center; /* Căn giữa ảnh và chữ theo chiều dọc */
+    gap: 40px; /* Khoảng cách giữa ảnh và chữ */
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Dấu chấm trên đường kẻ */
+.daucham {
+    position: absolute;
+    left: -11px; /* Căn chính xác vào đường kẻ dọc */
+    top: 5px;
+    width: 20px;
+    height: 20px;
+    background-color: #d32f2f;
+    border-radius: 50%;
+    border: 4px solid #fff;
+    box-shadow: 0 0 10px rgba(211, 47, 47, 0.3);
+}
+.vietnoidung{flex: 1; /* Chiếm 1 phần không gian còn lại */
+    text-align: left;}
+ .khungnoidung{  }
+.noidung h3 {
+    color: #d32f2f;
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+}
+
+.noidung p {
+    color: #555;
+    line-height: 1.7;
+    font-size: 1.05rem;
+    
+}
+.hinhanh{ flex:1; }
+.hinhanh img{ width: 400px; /* Ảnh luôn vừa vặn với khối chứa */
+    height: 250px; }
+@media (max-width: 600px) {
+    .tet-story {
+        margin-left: 30px; /* Tạo không gian cho đường kẻ trên màn hình nhỏ */
+    }
+    .title {
+        font-size: 2rem;
+    }
+}
+body{ padding-left: 25px; font-family: 'Dancing Script'; background-color: #FFFACD;}
+	</style>
+</head>
+<body>
+    <h2 class="title">HOẠT ĐỘNG ĐÓN TẾT</h2>
+
+    <div class="khoi">
+        <div class="daucham"></div>
+        	<div class="hinhanh">
+            <img src="dondep.jpg"></div>
+            <div class="noidung">
+            <h3> DỌN DẸP NHÀ CỬA</h3>
+            <p>Dọn dẹp nhà cửa trước thềm năm mới không chỉ là làm sạch không gian sống mà còn mang ý nghĩa 'tống cựu nghênh tân', xua tan những bụi bặm, muộn phiền của năm cũ. Một ngôi nhà ngăn nắp, tinh tươm được tin là lời mời gọi chân thành nhất gửi đến vị thần Tài lộc và những điều may mắn ghé thăm gia đình trong năm Bính Ngọ.Tiếng cười nói rộn rã khi cả nhà cùng nhau sơn sửa, trang hoàng lại tổ ấm chính là nhịp cầu gắn kết yêu thương, tạo nên những kỷ niệm sum vầy vô giá. Khi mọi góc nhỏ đều sáng bừng và sạch sẽ, đó cũng là lúc sắc hồng của hoa đào, sắc vàng của hoa mai tỏa sáng nhất, sẵn sàng cho một khởi đầu rực rỡ.</p>
+        </div>
+    </div>
+
+    <div class="khoi">
+        <div class="daucham"></div>
+ 
+        	<div class="hinhanh">
+        		<img src="cungongtao.jpg"></div>
+        	<div class="noidung">
+            <h3>CÚNG ÔNG CÔNG ÔNG TÁO</h3>
+            <p>Cứ đến ngày 23 tháng Chạp, các gia đình Việt lại thành tâm chuẩn bị mâm cơm mặn và ba chú cá chép vàng để tiễn chân các vị thần Táo quân chầu trời. Đây là dịp để các vị thần báo cáo với Ngọc Hoàng những chuyện vui buồn, đức hạnh của gia chủ trong suốt một năm qua, đồng thời cầu mong sự chở che cho năm mới. Hình ảnh cá chép hóa rồng vượt vũ môn không chỉ là phương tiện di chuyển của các Táo mà còn biểu tượng cho tinh thần vượt khó và khát vọng thăng hoa của người Việt. Lễ cúng còn là khoảnh khắc cả gia đình cùng lắng lại, thành kính hướng về nguồn cội, gửi gắm niềm tin vào một năm Bính Ngọ ấm no và hạnh phúc.</p>
+        </div>
+        </div>
+    </div>
+    <div class="khoi">
+        <div class="daucham"></div>
+        <div class="hinhanh">
+        	<img src="lixi.jpg"> </div>
+        <div class="noidung">
+            <h3>NHẬN LÌ XÌ </h3>
+            <p>Những chiếc bao lì xì đỏ thắm không chỉ là món quà vật chất, mà còn là biểu tượng của sự may mắn, lời chúc bình an và vạn sự như ý gửi trao nhau trong ngày đầu năm. Lì xì là nhịp cầu kết nối tình thân, nơi con cháu thể hiện lòng hiếu thảo với ông bà, cha mẹ và người lớn gửi gắm niềm tin, hy vọng vào thế hệ trẻ thơ. Phong tục mừng tuổi đầu năm từ lâu đã trở thành một nét đẹp văn hóa không thể thiếu, làm đậm đà thêm hương vị Tết Việt và lan tỏa niềm vui đến mọi nhà. Dù mệnh giá lớn hay nhỏ, giá trị thực sự của lì xì nằm ở tấm lòng người trao, cầu mong một năm mới Bính Ngọ sung túc, hạnh phúc và tràn đầy tiếng cười.</p>
+        </div>
+    </div>
+
+    <div class="khoi">
+        <div class="daucham"></div>
+        <div class="hinhanh">
+        	<img src="goibanhchung.jpg"></div>
+        <div class="noidung">
+            <h3>GÓI BÁNH CHƯNG</h3>
+            <p>Gói bánh chưng không chỉ là việc tạo ra một món ăn, mà là nghệ thuật gói ghém cả tinh hoa đất trời vào trong những lớp lá dong xanh mướt, tượng trưng cho lòng biết ơn tổ tiên sâu sắc. Mùi thơm của gạo nếp cái hoa vàng hòa quyện cùng vị bùi của đậu xanh và béo ngậy của thịt mỡ tạo nên hương vị Tết bất diệt, nhắc nhở mỗi người về nguồn cội và bản sắc dân tộc. Khoảnh khắc cả gia đình quây quần bên nồi bánh đỏ lửa, canh chừng từng giờ phút trong cái se lạnh của đêm giao thừa chính là mảnh ghép hạnh phúc nhất của ngày Tết đoàn viên. Chiếc bánh chưng vuông vức đại diện cho Đất, là lời cầu chúc cho một năm mới Bính Ngọ mưa thuận gió hòa, mùa màng tươi tốt và cuộc sống sung túc, trọn vẹn cho mọi nhà.</p>
+        </div>
+    </div>
+    <div class="khoi">
+    	<div class="daucham"></div>
+    	<div class="hinhanh">
+    		<img src="dilechua.jpg"></div>
+    	<div class="noidung">
+    		<h3> ĐI LỄ CHÙA NGÀY TẾT</h3>
+    		<p> Đi lễ chùa đầu năm là nét đẹp tâm linh thuần khiết, nơi mỗi người gửi gắm những ước nguyện về một năm mới an khang, thịnh vượng và tràn đầy phúc lộc. Giữa mùi hương trầm thoang thoảng và tiếng chuông chùa ngân vang, mọi ưu phiền của năm cũ như được trút bỏ, nhường chỗ cho sự thanh thản và tĩnh lặng trong tâm hồn. Dưới mái chùa cổ kính, chúng ta chắp tay thành kính cầu mong cho ông bà, cha mẹ được bách niên giai lão và con cháu trong nhà luôn thuận hòa, yêu thương nhau. Bước chân vào cửa thiền những ngày khai xuân không chỉ để cầu may, mà còn là dịp để mỗi người hướng tâm về những giá trị thiện lành, khởi đầu một năm Bính Ngọ đầy hỷ lạc.</p>
+    	</div></div>
+    <h2 class="title"> MỘT SỐ VIDEO TẾT </h2>
+    <center>
+   <video src="videotet.mp4"  controls></video>
+   <h4> Khám phá về Tết Nguyên Đán (Youtube: Thư viện Bé con) </h4>
+</center>
+
+
+</body>
+</html>
